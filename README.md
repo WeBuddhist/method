@@ -7,6 +7,9 @@
 
 [Download latest PDF](https://github.com/WeBuddhist/method/releases/latest/download/The-WeBuddhist-Method.pdf) · [Versioned releases](https://github.com/WeBuddhist/method/releases) · [Four-step poster](method.png) · [Before-and-after poster](before-after.png)
 
+
+**Role playbooks:** [🤝 Community Partner](playbooks/community-partner.md) · [🛠️ Solutions Engineer](playbooks/solutions-engineer.md) · [Both shareables](playbooks/README.md)
+
 <p>
   <a href="method.png"><img src="method.png" alt="The WeBuddhist Method: four-step workflow" width="340" /></a>
   <a href="before-after.png"><img src="before-after.png" alt="Before and after: human relay versus shared experiences and feelings" width="340" /></a>
