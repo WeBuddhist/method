@@ -5,7 +5,7 @@
 **Version:** 2026.12.5  
 **Version date:** 20 December 2026
 
-[Download the PDF (v2026.12.5)](The-WeBuddhist-Method-v2026.12.5.pdf) · [Four-step poster](method.png) · [Before-and-after poster](before-after.png)
+[Download latest PDF](https://github.com/WeBuddhist/method/releases/latest/download/The-WeBuddhist-Method.pdf) · [Versioned releases](https://github.com/WeBuddhist/method/releases) · [Four-step poster](method.png) · [Before-and-after poster](before-after.png)
 
 <p>
   <a href="method.png"><img src="method.png" alt="The WeBuddhist Method: four-step workflow" width="340" /></a>
@@ -110,6 +110,8 @@ These frameworks informed the research checklist; their solution-side content re
 ## Version history
 
 Versions use `YYYY.MM.REVISION`. Start at revision 1 each month; increment the final number for subsequent releases in that month. Keep the Markdown and PDF aligned.
+
+**Publishing a new version:** Update the Version, Version date and version-history entry here, then commit the matching versioned PDF (`The-WeBuddhist-Method-vYYYY.MM.REVISION.pdf`) and any updated shareables to `main` together. The [Publish WeBuddhist Method workflow](https://github.com/WeBuddhist/method/actions/workflows/publish-method.yml) validates the files, creates the tagged release, publishes the versioned PDF and updates the permanent latest-PDF link automatically. Do not overwrite a published version.
 
 - **2026.12.5** - Strengthen user reality with deeper motivations, prioritization, wider environment, stakeholders and trust, say/do gaps and evidence quality; add section icons.
 - **2026.12.4** - Replace Desired Experience with Success Measures; distinguish existing, user-requested and proposed solutions; strengthen first-principles exploration.
