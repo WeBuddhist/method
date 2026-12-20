@@ -1,0 +1,117 @@
+name: Publish WeBuddhist Method
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'The-WeBuddhist-Method-v*.pdf'
+      - 'method.png'
+      - 'before-after.png'
+      - '.github/workflows/publish-method.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-method
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out current main and all tags
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Validate version and publication files
+        id: version
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, re, pathlib
+          readme = pathlib.Path("README.md").read_text()
+          versions = re.findall(r"^\*\*Version:\*\* (\d{4}\.(?:0[1-9]|1[0-2])\.[1-9]\d*)\s*$", readme, re.M)
+          if len(versions) != 1:
+              raise SystemExit("Exactly one YYYY.MM.REVISION Version header is required.")
+          version = versions[0]
+          pdf = pathlib.Path(f"The-WeBuddhist-Method-v{version}.pdf")
+          if not pdf.is_file() or not pdf.read_bytes().startswith(b"%PDF-"):
+              raise SystemExit(f"Missing or invalid PDF: {pdf}")
+          for poster in ("method.png", "before-after.png"):
+              if not pathlib.Path(poster).is_file():
+                  raise SystemExit(f"Missing shareable: {poster}")
+          history = re.search(r"^- \*\*" + re.escape(version) + r"\*\*\s*[-–—]\s*(.+)$", readme, re.M)
+          if not history:
+              raise SystemExit(f"Add version {version} to the README version history.")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print(f"version={version}", f"tag=v{version}", f"pdf={pdf}", sep="\n", file=out)
+          pathlib.Path("release-notes.md").write_text(
+              history.group(1) + "\n\n"
+              f"[Read the Method](https://github.com/WeBuddhist/method/tree/v{version}) · "
+              f"[Four-step poster](https://github.com/WeBuddhist/method/blob/v{version}/method.png) · "
+              f"[Before-and-after poster](https://github.com/WeBuddhist/method/blob/v{version}/before-after.png)\n"
+          )
+          PY
+
+      - name: Publish versioned PDF and stable download
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.version.outputs.tag }}
+          PDF: ${{ steps.version.outputs.pdf }}
+        run: |
+          set -euo pipefail
+          # Never replace a historical version or promote an older release.
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '.tag_name' 2>/dev/null || true)
+          if [[ -n "$latest" && "$latest" != "$TAG" ]]; then
+            python3 - "$latest" "$TAG" <<'PY'
+          import re, sys
+          def parts(tag):
+              if not re.fullmatch(r"v\d{4}\.\d{2}\.\d+", tag):
+                  raise SystemExit(f"Unexpected release tag: {tag}")
+              return tuple(map(int, tag[1:].split(".")))
+          if parts(sys.argv[2]) < parts(sys.argv[1]):
+              raise SystemExit("Refusing to replace a newer release with an older version.")
+          PY
+          fi
+          if git show-ref --verify --quiet "refs/tags/$TAG"; then
+            git show "$TAG:$PDF" | cmp - "$PDF" || {
+              echo "::error::This PDF differs from the published tag. Increment the version."
+              exit 1
+            }
+          fi
+          mkdir -p release-assets
+          cp "$PDF" release-assets/The-WeBuddhist-Method.pdf
+
+          # Draft first: the latest download only changes when both assets are ready.
+          if ! gh release view "$TAG" --json tagName >/dev/null 2>&1; then
+            gh release create "$TAG" --target "$(git rev-parse HEAD)" \
+              --title "The WeBuddhist Method $TAG" --notes-file release-notes.md --draft
+          fi
+          # Existing releases are never overwritten. Missing assets can be added on a retry.
+          for asset in "$PDF" release-assets/The-WeBuddhist-Method.pdf; do
+            name=$(basename "$asset")
+            if gh release view "$TAG" --json assets --jq '.assets[].name' | grep -Fxq "$name"; then
+              gh release download "$TAG" --pattern "$name" --output - | cmp - "$asset" || {
+                echo "::error::Existing release asset differs; increment the version instead of overwriting."
+                exit 1
+              }
+              echo "Already published and verified: $name"
+            else
+              gh release upload "$TAG" "$asset"
+            fi
+          done
+          if [[ "$(gh release view "$TAG" --json isDraft --jq .isDraft)" == true ]]; then
+            gh release edit "$TAG" --draft=false --latest
+          elif [[ "$latest" != "$TAG" ]]; then
+            gh release edit "$TAG" --latest
+          fi
+          echo "Published $TAG — https://github.com/$GITHUB_REPOSITORY/releases/latest"
+
