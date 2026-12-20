@@ -2,10 +2,10 @@
 
 **We feel. AI builds. Repeat.**
 
-**Version:** 2026.12.2  
+**Version:** 2026.12.3  
 **Version date:** 20 December 2026
 
-[Download the PDF (v2026.12.2)](The-WeBuddhist-Method-v2026.12.2.pdf) · [Four-step poster](method.png) · [Before-and-after poster](before-after.png)
+[Download the PDF (v2026.12.3)](The-WeBuddhist-Method-v2026.12.3.pdf) · [Four-step poster](method.png) · [Before-and-after poster](before-after.png)
 
 <p>
   <a href="method.png"><img src="method.png" alt="The WeBuddhist Method: four-step workflow" width="340" /></a>
@@ -60,25 +60,26 @@ Start with as few as possible. Limits apply across the entire product or service
 | Desired outcomes | Describe what should become easier, less painful or more joyful for each primary job, without specifying how. |
 | Success measures | Define how to measure the outcomes, including baselines and targets where known. Measure user benefit, not feature delivery. |
 
-> **The golden rule:** Be as specific as possible about the desired user experience, and as open as possible about how to achieve it.
+> **The golden rule:** Be specific about the experience. Be open about the solution.
 
 ## Where we draw the line
 
-The Constitution defines the **what and why**, never the mechanism or the **how**. It gives AI enough user context to discover the best solution, even when that solution is not an app.
+The Constitution defines the **what and why**, never the mechanism or the **how**. Even high-level solution concepts and inspirational examples belong outside the Constitution. AI must be free to discover a completely different solution, even if it is not an app.
 
 | In the Constitution | Outside the Constitution |
 |---|---|
+| Help users discover new teachings daily, in short breaks. | An Instagram-style feed with short videos and image carousels. |
 | Help users remember their daily practice. | Send push notifications. |
 | Help users feel progress and continuity. | Implement a streak counter. |
 | Help remote participants feel part of a group chanting event. | Build an iOS app or a VR experience. |
 | Help students find relevant commentaries. | Use semantic search or a vector database. |
 | Make teachings accessible to people without reliable internet. | Use Flutter or a local SQLite database. |
 
-**Boundary test:** Would this statement still matter if we replaced the entire product with a completely different solution? If it names a mechanism, feature, platform or technology, rewrite it as a user outcome. Keep genuine external constraints, with evidence. Document existing tools and approaches only as observations of user reality, never as prescriptions.
+**Boundary test:** Would this statement still matter if we replaced the entire product with a completely different solution? If it names a mechanism, feature, platform or technology, rewrite it as a user outcome. Keep genuine external constraints, with evidence. **Existing solutions:** Document tools and approaches as evidence of what users do, prefer, struggle with or enjoy, never as recommendations for what to build. Include only observed or evidenced preferences; label assumptions.
 
 ## Keep a separate Solution Journal
 
-Record solution hypotheses, prototypes, features, past experiments, their measured results, designs, architecture and technical decisions here. Link each hypothesis to a primary job, pain or joy. Treat ideas as optional and challengeable, never as Constitution requirements.
+Record all proposed solutions here, including high-level concepts, inspirational examples, interaction patterns, features, prototypes, measured experiments, designs, architecture and technical decisions. Link each hypothesis to a primary job, pain or joy. Treat ideas as optional and challengeable, never as Constitution requirements.
 
 ## Give new AI models a fresh start
 
@@ -94,5 +95,7 @@ Record solution hypotheses, prototypes, features, past experiments, their measur
 
 Versions use `YYYY.MM.REVISION`. Start at revision 1 each month; increment the final number for subsequent releases in that month. Keep the Markdown and PDF aligned.
 
+- **2026.12.3** - Explicitly exclude even high-level solution concepts; distinguish evidence of existing solutions from proposals; add a learning-feed example.
 - **2026.12.2** - Separate user reality and desired experience from the Solution Journal; define the boundary and fresh-start AI workflow.
 - **2026.12.1** - First version of the method and User Constitution specification.
+
