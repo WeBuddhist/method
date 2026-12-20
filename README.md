@@ -2,10 +2,10 @@
 
 **We feel. AI builds. Repeat.**
 
-**Version:** 2026.12.4  
+**Version:** 2026.12.5  
 **Version date:** 20 December 2026
 
-[Download the PDF (v2026.12.4)](The-WeBuddhist-Method-v2026.12.4.pdf) · [Four-step poster](method.png) · [Before-and-after poster](before-after.png)
+[Download the PDF (v2026.12.5)](The-WeBuddhist-Method-v2026.12.5.pdf) · [Four-step poster](method.png) · [Before-and-after poster](before-after.png)
 
 <p>
   <a href="method.png"><img src="method.png" alt="The WeBuddhist Method: four-step workflow" width="340" /></a>
@@ -45,22 +45,24 @@ Start with as few as possible. Limits apply across the entire product or service
 
 | Part | What to document |
 |---|---|
-| Context | Community, culture, language, location, environment, trends and existing ecosystem. |
-| User personas | Backgrounds, habits, motivations, needs and audience share (%). |
-| Primary jobs & urges | What users fundamentally want to accomplish, who wants it, why it matters and how often. |
-| Existing solutions & journeys | How users accomplish each job today: routines, in-person activities, tools, apps and services. Document what works and what does not, without assuming a new solution will be better. |
-| Pains & joys | What causes friction or makes the experience enjoyable while doing each job. |
-| User wishes | What users wish were different, and why. Record these as attributed research evidence, not requirements; put concrete solution requests in the Solution Journal, linked to the underlying wish. |
-| Real constraints | Evidence-based limits: language, accessibility, connectivity, resources, traditions and other genuine obligations. |
-| Evidence | Firsthand experience, interviews, observations, feedback, qualitative analysis and quantitative analytics. |
+| 🌍 Environment | Community, culture, language, location and the wider environment: demographic and user trends, institutions and alternatives, technological and social changes, regulations and economic conditions. |
+| 👥 User personas | Backgrounds, habits, needs and audience share (%). Who uses, decides, influences, organizes or pays? Who do they trust, and where do they get information? |
+| 🎯 Primary jobs | What users fundamentally want to accomplish, who wants it, how important it is and how often it arises. |
+| ❤️ Urges | Why each job matters: practical, emotional and social motivations; importance, intensity and consequences if the job is not done. |
+| 🛤️ Existing solutions & journeys | What users actually do today, including in-person activities, routines, tools, apps and services. What works, what does not, what it costs in time, effort or money, and what makes changing difficult? |
+| 😣 Pains | Friction, fears and problems while doing each job. Rank by importance, intensity and frequency. |
+| 😊 Joys | Meaningful, enjoyable or satisfying moments while doing each job. Rank by importance, intensity and frequency. |
+| 💬 User wishes | What users wish were different and why. Attribute wishes to users; note contradictions between what they say, intend and do. Link concrete requests to the Solution Journal. |
+| 🚧 Real constraints | Genuine limits and obligations: language, accessibility, time, cost, connectivity, resources, traditions and other evidence-based constraints. |
+| 🔍 Evidence | Distinguish direct observation, user reports, quantitative measurements, team assumptions and AI hypotheses. Record sources and confidence; validate uncertain findings with users. |
 
 ### Part 2. Success measures
 
 | Measure | What to evaluate |
 |---|---|
-| Job success | Are users more successful in accomplishing their primary job? |
-| Less pain | Is there less friction, effort or frustration while doing the job? |
-| More joy | Is the experience more meaningful, enjoyable or satisfying while doing the job? |
+| 🎯 Job success | Are users more successful in accomplishing their primary job? |
+| 😣 Less pain | Is there less friction, effort or frustration while doing the job? |
+| 😊 More joy | Is the experience more meaningful, enjoyable or satisfying while doing the job? |
 
 Use qualitative and quantitative evidence, baselines and outcome targets where known; label provisional estimates and targets. Measure user benefit, not feature delivery or usage of a particular mechanism. Keep the measures and assumptions open to revision when new evidence reveals unexpected benefits or unmet needs.
 
@@ -95,13 +97,25 @@ Record all proposed solutions here, whether suggested by users, our team or AI. 
 >
 > The Constitution is the enduring foundation. Every solution is replaceable.
 
+## Further reading
+
+These frameworks informed the research checklist; their solution-side content remains separate from the User Constitution.
+
+- [Strategyzer: Value Proposition Canvas](https://www.strategyzer.com/library/the-value-proposition-canvas)
+- [Strategyzer: Business Model Environment](https://www.strategyzer.com/library/your-business-model-environment)
+- [Dave Gray: Updated Empathy Map Canvas](https://medium.com/@davegray/updated-empathy-map-canvas-46df22df3c8a)
+- [Strategyzer: Business Model Canvas](https://www.strategyzer.com/library/the-business-model-canvas)
+- [Strategyzer: Testing Business Ideas](https://www.strategyzer.com/library/testing-business-ideas-book-summary)
+
 ## Version history
 
 Versions use `YYYY.MM.REVISION`. Start at revision 1 each month; increment the final number for subsequent releases in that month. Keep the Markdown and PDF aligned.
 
+- **2026.12.5** - Strengthen user reality with deeper motivations, prioritization, wider environment, stakeholders and trust, say/do gaps and evidence quality; add section icons.
 - **2026.12.4** - Replace Desired Experience with Success Measures; distinguish existing, user-requested and proposed solutions; strengthen first-principles exploration.
 - **2026.12.3** - Explicitly exclude even high-level solution concepts; distinguish evidence of existing solutions from proposals; add a learning-feed example.
 - **2026.12.2** - Separate user reality and desired experience from the Solution Journal; define the boundary and fresh-start AI workflow.
 - **2026.12.1** - First version of the method and User Constitution specification.
+
 
 
