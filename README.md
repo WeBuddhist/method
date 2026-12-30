@@ -2,8 +2,8 @@
 
 **We feel. AI builds. Repeat.**
 
-**Version:** 2026.12.5  
-**Version date:** 20 December 2026
+**Version:** 2026.12.6  
+**Version date:** 30 December 2026
 
 [Download latest PDF](https://github.com/WeBuddhist/method/releases/latest/download/The-WeBuddhist-Method.pdf) · [Versioned releases](https://github.com/WeBuddhist/method/releases) · [Four-step poster](method.png) · [Before-and-after poster](before-after.png)
 
@@ -21,12 +21,59 @@ Every product or service must have its own **User Constitution**. It is the livi
 
 ## The four-step method
 
-1. **Feel together.** Share real users’ experiences, in person or online. Feel their urge to get the main job done, their pain while doing it and their joy while doing it. Validate your understanding directly with them.
-2. **Document what they feel.** Speak in your own language. Let AI organize what you observe, feel and measure into the User Constitution. Include evidence, distinguish facts from assumptions and keep the document current.
-3. **Build with AI.** Guide AI with the User Constitution and analytics. Find solutions, fix bugs, build or improve features, automate tests and analytics. Review, test and deploy. Record solutions separately in the Solution Journal.
-4. **Feel again with more users.** Use the new solution together. Measure: is the main job easier to complete, with less pain and more joy? Feed firsthand observations and analytics back into the User Constitution.
+1. **Feel together.** Join users in a real activity. Understand their urge, pains and joys. Confirm what you heard and save evidence.
+2. **Document what they feel.** Organize the evidence with AI, explore alternatives with users and record what you agree to build.
+3. **Build with AI.** Implement the agreed improvement, test it and put the updated version in users’ hands.
+4. **Feel again with more users.** Try it together. Is the job easier? Is there less pain and more joy? Record the result and meet again.
 
 **Repeat with users.** Update the Constitution whenever new evidence changes what we know.
+
+## What each step produces
+
+The same four steps apply to every community. The **Community Partner** represents the community and keeps people involved. The **Solutions Engineer** owns documentation and delivery from day one. Both join real activities, check what they learn and share responsibility for user outcomes and analytics.
+
+### 1. Feel together
+
+- **Meetings and communication.** The Community Partner connects the team with members, leaders and early testers. Agree on a group channel, book the next activity in Calendar and link both from the community’s Drive workspace. Record which sessions actually happened.
+- **User Evidence.** Leave each session with something concrete. With permission, save notes, a voice recording, a transcript, screenshots or photos in the product’s User Evidence folder in Drive. A dated note works when recording is inappropriate. The engineer makes sure the evidence is captured.
+
+### 2. Document what they feel
+
+Keep four artifacts in the relevant product or service workspace in Drive. The folders accept material in any language or format. The two living documents organize what the team knows and what it has agreed to build.
+
+| Focus | Working folder | Living document |
+| --- | --- | --- |
+| Understand users | **User Evidence** holds original observations, reports, feedback and measurements. | **User Constitution** prioritizes users’ jobs, journeys, pains, joys, constraints and success measures. Link findings to evidence and identify assumptions. |
+| Explore solutions | **Solution Journal** holds requests, alternatives, sketches, screenshots, prototypes, experiments and results. | **Product Specifications** describe agreed behavior, what to change and how to check it. Link selected designs, GitHub issues and bug reports. |
+
+First, synthesize the evidence. Create the Constitution or revise it when the evidence warrants a change. A Feedback Digest is a view of recent evidence. Then use the Constitution to explore options with users and AI. Try different versions of a screen together. Keep all options in the Journal and move agreed choices into the Specifications. The Community Partner contributes and checks the interpretation. The engineer keeps all four artifacts current and fixes gaps in how the team captures information.
+
+### 3. Build with AI
+
+**Output — a tested, versioned build in users’ hands.** The Solutions Engineer uses the Product Specifications to guide AI, checks the change and delivers the nightly build to the Community Partner and intended testers, directly or through the partner. Give them the version or date, a working link or installation instructions, what changed and one task to try. Confirm they can open it.
+
+Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace that fits the community, such as every two days. A prototype can help people choose in Step 2. Step 3 ends when people can actually use the updated version. For a service, deliver the revised material or process people can try.
+
+**Example handoff**
+
+> Tonight’s build · 30 December · [test link]. We moved the request form below the verse. Please open it on your phone and type a name during the chant. Can you still see the next verse when the keyboard opens? Tell us what happened in the group.
+
+### 4. Feel again with more users
+
+**Output — new User Evidence and the next meeting.** The Community Partner tries the build or brings in beta testers, early adopters and other stakeholders. Join them as they repeat the real task. Compare job success, pain and joy with the previous experience. The engineer links feedback to the version tested and records the decision to keep, improve or stop in the Journal. Book the next session and repeat.
+
+**Example.** A practitioner loses her place while requesting a blessing. Save her account in User Evidence. The Constitution records the need to keep chanting. Compare two layouts in the Journal. The Specifications say the verse must stay visible while she types. Send her the updated build and watch whether she can follow the next verse. Save what happened as new evidence.
+
+## Keep at least 80% familiar in each phase
+
+For a major transformation, change **no more than 20% of the user experience in any one phase**. This is a WeBuddhist design rule. It concerns what users have to relearn, separate from the team’s 80/20 goal for working time.
+
+- **Feel together.** Walk through the current journey. Ask which routines, words, controls and landmarks people rely on. Pay attention to the parts they use most.
+- **Document what they feel.** Map the familiar journey in the Constitution. Compare transition options in the Journal. In Product Specifications, identify what stays familiar, what changes now, what waits and how users will test it. Estimate the share of the experience affected from the user’s perspective, including effort and frequency. Counting screens or lines of code can be misleading.
+- **Build with AI.** Ship only the agreed phase. Count all changes in that phase together. Several nightly builds can refine one phase. A new build does not reset the 20% limit.
+- **Feel again with more users.** Watch returning users perform the same task. Can they find their way without coaching? Do they feel at home? If they get lost, pause and simplify or restore familiar cues. Begin the next phase only once users are comfortable.
+
+**Example.** A redesign affecting 90% of the original journey needs at least five phases. A possible plan is 20%, 20%, 20%, 20% and 10%, with smaller steps if needed. Check each phase against the experience people now know. For a chanting session, try a new way to request a blessing while keeping the familiar text, controls and navigation in place. Test that change before moving anything else.
 
 ## Working rules for humans and AI
 
@@ -116,11 +163,9 @@ Versions use `YYYY.MM.REVISION`. Start at revision 1 each month; increment the f
 
 **Publishing a new version:** Update the Version, Version date and version-history entry here, then commit the matching versioned PDF (`The-WeBuddhist-Method-vYYYY.MM.REVISION.pdf`) and any updated shareables to `main` together. The [Publish WeBuddhist Method workflow](https://github.com/WeBuddhist/method/actions/workflows/publish-method.yml) validates the files, creates the tagged release, publishes the versioned PDF and updates the permanent latest-PDF link automatically. Do not overwrite a published version.
 
+- **2026.12.6** - Clarify the existing four steps, artifact ownership, delivery of versioned builds to users and the testing schedule. Keep at least 80% of the experience familiar in each phase.
 - **2026.12.5** - Strengthen user reality with deeper motivations, prioritization, wider environment, stakeholders and trust, say/do gaps and evidence quality; add section icons.
 - **2026.12.4** - Replace Desired Experience with Success Measures; distinguish existing, user-requested and proposed solutions; strengthen first-principles exploration.
 - **2026.12.3** - Explicitly exclude even high-level solution concepts; distinguish evidence of existing solutions from proposals; add a learning-feed example.
 - **2026.12.2** - Separate user reality and desired experience from the Solution Journal; define the boundary and fresh-start AI workflow.
 - **2026.12.1** - First version of the method and User Constitution specification.
-
-
-
