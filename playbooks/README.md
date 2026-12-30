@@ -4,6 +4,8 @@
 
 Two people, one community, one shared goal: help Buddhists practice, learn and connect daily.
 
+**Every change starts with an end user.** Join someone doing a real job. Share the urge that drives them, the pains along the way and the small joys that make it worth doing. Use those three feelings to decide what to change, what to preserve and what to try next.
+
 [Read the WeBuddhist Method](https://github.com/WeBuddhist/method) · [Latest PDF](https://github.com/WeBuddhist/method/releases/latest/download/The-WeBuddhist-Method.pdf)
 
 | 🤝 Community Partner | 🛠️ Solutions Engineer |

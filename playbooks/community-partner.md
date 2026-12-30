@@ -10,6 +10,8 @@
 
 You represent the community. Use your relationships, language and firsthand knowledge to keep the team in regular contact with members. Help the Solutions Engineer understand what is happening, answer questions and find people who know what you do not. Both of you are responsible for results. The engineer owns the documentation and the build. You are never expected to code, build or deploy.
 
+**Every change starts with an end user.** Join a member doing the real job. Ask what they feel the urge to accomplish and why. Notice what hurts and which small moments they enjoy. Help the engineer protect those joys and explore what might add another. Check the idea with members themselves.
+
 ## Get ready together
 
 - Agree on regular availability, ideally daily at the beginning and during events. Participation may be voluntary. WeBuddhist may offer a stipend when needed to make time for meetings, testing and outreach.
@@ -32,7 +34,7 @@ You represent the community. Use your relationships, language and firsthand know
 - Capture concrete user requests and ideas in the **Solution Journal** with the original context. A request is a clue, not an instruction.
 - Review the AI-created notes for accuracy; remove identifying or sensitive details unless you have permission and an appropriate private place to store them.
 
-**Voice-note prompt:** “I was with [type of user] during [activity]. They were trying to [job] because [urge]. I saw/heard/felt [pain or joy] while they tried to do it. They currently use [approach]. Here is what I directly observed and what they told me. We still need to check [unknown]. Organize this into the User Constitution; put solution ideas in the Solution Journal.”
+**Voice-note prompt.** “I joined [person] for [activity]. They wanted to [job] because [urge]. They struggled when [pain]. They enjoyed [small joy]. Here’s what I saw, what they told me and what I still need to ask. We could try [idea] to make [moment] more enjoyable. Keep that idea in the Solution Journal until we test it.”
 
 **Choose together.**
 
@@ -50,7 +52,7 @@ You represent the community. Use your relationships, language and firsthand know
 ### 4. 👥 Feel again with more users
 
 - Test it yourself or share it with beta testers, early adopters and other stakeholders. Return to the original users and bring in more people. Repeat the real activity together.
-- Ask and observe: did they get the job done more easily? Less pain? More joy? What surprised us?
+- Ask the person to show you what felt easier, what still hurt and which familiar joys stayed or disappeared. Did the change bring any new joy?
 - Review automated analytics and qualitative feedback with the Solutions Engineer. Help interpret numbers in the community context. Ask for examples, not only opinions.
 - If an issue arises during a live event, alert your pair immediately, give context and recheck with participants once fixed. Do not wait until an event ends.
 - Send the engineer the version tested, what happened and any permitted notes or screenshots for **User Evidence**. Agree on the next priority and book the next session.

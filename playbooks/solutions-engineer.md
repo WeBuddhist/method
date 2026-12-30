@@ -10,6 +10,8 @@
 
 You own documentation and delivery from the first meeting through every release and follow-up. You and the Community Partner share responsibility for user outcomes and analytics. Join users directly, exercise technical judgment and guide AI. The Community Partner represents the community, helps you reach people and contributes evidence and feedback.
 
+**Every change starts with an end user.** Before building, trace the proposal to one person’s job and all three feelings. What drives them? Where do they struggle? Which small moments do they enjoy? Join them to find out. A feature request can start the conversation.
+
 ### 1. 🤝 Feel together
 
 - Join the Community Partner and users in their actual Buddhist activities, in person or online. Use what they use, observe the real environment and talk to both leaders and members.
@@ -26,7 +28,7 @@ You own documentation and delivery from the first meeting through every release 
 - Maintain the **User Evidence** and **Solution Journal** folders and the **User Constitution** and **Product Specifications** documents in the relevant Drive workspace. Link existing files and issues. Keep sensitive material in its authorized location.
 
 - Give AI the Constitution and relevant analytics. Ask it to challenge assumptions and explore alternatives, including non-software solutions. For a fresh-start exploration, withhold proposed mechanisms and technical stack until after the first pass.
-- Compare options with users and the Community Partner. Try prototypes or live edits together. Keep alternatives and reasons in the Journal. Write agreed behavior and how to test it in Product Specifications, linking designs, issues and bug reports.
+- Compare options with users and the Community Partner. Try prototypes or live edits together. Keep alternatives and reasons in the Journal. In Product Specifications, link each agreed change to the job, urge, pains and small joys in the Constitution. State what should improve, what must stay enjoyable and how users will check it. Link designs, issues and bug reports.
 
 ### 3. ✨ Build with AI
 
@@ -39,7 +41,7 @@ You own documentation and delivery from the first meeting through every release 
 - Deliver a tested, versioned nightly build to the Community Partner and intended users, directly or through the partner. Include a working link or installation steps, what changed and one task to try. Check users can open it. A successful deployment alone does not complete this step.
 - Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace that fits the community, such as every two days.
 
-**AI brief:** “Read our User Constitution and analytics. What is the primary job? Explain the most important friction and opportunities for joy. Compare alternatives with us. Once we agree, implement the Product Specifications with tests and measurement. Clearly label assumptions. Do not change requirements without evidence.”
+**AI brief.** “Show the evidence for the end user’s job, urge, pains and small joys. Flag gaps for us to check with users. Compare ways to ease the pain, protect existing joys and add a small new joy. Label new ideas as hypotheses. Build the agreed option from Product Specifications and help us test the impact with users.”
 
 ### 4. 👥 Feel again with more users
 
