@@ -2,8 +2,8 @@
 
 **We feel. AI builds. Repeat.**
 
-**Version:** 2026.12.8  
-**Version date:** 30 December 2026
+**Version:** 2026.12.9  
+**Version date:** 31 December 2026
 
 ## Every change starts with an end user
 
@@ -18,7 +18,7 @@ Follow the same person through the same job. Let them show you. Check your under
 [Download latest PDF](https://github.com/WeBuddhist/method/releases/latest/download/The-WeBuddhist-Method.pdf) · [Versioned releases](https://github.com/WeBuddhist/method/releases) · [Four-step poster](method.png) · [Before-and-after poster](before-after.png)
 
 
-**Role playbooks:** [🤝 Community Partner](playbooks/community-partner.md) · [🛠️ Solutions Engineer](playbooks/solutions-engineer.md) · [Both shareables](playbooks/README.md)
+**Role playbooks:** [🤝 Community Partner](playbooks/community-partner.md) · [🛠️ Community-Embedded Engineer](playbooks/solutions-engineer.md) · [Both shareables](playbooks/README.md)
 
 <p>
   <a href="method.png"><img src="method.png" alt="The WeBuddhist Method: four-step workflow" width="340" /></a>
@@ -29,7 +29,11 @@ Every product or service must have its own **User Constitution**. It is the livi
 
 ## The four-step method
 
-The **Community Partner** brings people together and represents the community. The **Solutions Engineer** owns documentation and delivery from day one. Both join real activities and take responsibility for outcomes.
+The **Community Partner** brings people together and represents the community. The **Community-Embedded Engineer (Forward Deployed Engineer)** owns documentation and delivery from day one. Both join real activities and take responsibility for outcomes.
+
+Use **Community-Embedded Engineer (CEE)** within WeBuddhist and with partners. Use **Forward Deployed Engineer (FDE)** on CVs and LinkedIn. Both titles describe the same role.
+
+AI writes all the code. The CEE works alongside users to uncover problems, decide what matters, guide AI, verify the build and help people through changes. The pair checks whether the work made a difference.
 
 ## What each step produces
 
@@ -53,7 +57,7 @@ The partner checks the interpretation with users. The engineer checks AI summari
 
 - 📓 **Solution Journal** — Explore options with users and AI. Save requests, ideas, screenshots, AI prototypes and experiments in this folder. Try live edits together. Record why people prefer an option and which possibilities remain open.
 - 📋 **Product Specifications** — Compare options with users. Write down what to build, how it should work and how to test it. Link the choice to the job, urge, pains and small joys in the Constitution. State what to improve and what to preserve. Link designs, issues and bug reports.
-- 📱 **New Build** — The engineer implements and tests the agreed change with AI. Deliver the versioned nightly build to the partner and users. Include the date or version, a working link or installation steps, what changed and one task to try. Confirm users can open it.
+- 📱 **New Build** — AI implements the agreed change. The CEE tests the result. Deliver the versioned nightly build to the partner and users. Include the date or version, a working link or installation steps, what changed and one task to try. Confirm users can open it.
 
 Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace such as every two days. A prototype helps users choose. Delivery means users have a working version in hand. For a service, give them the revised material or process to try.
 
@@ -84,7 +88,7 @@ For a major transformation, change **no more than 20% of the user experience in 
 
 ## Working rules for humans and AI
 
-- **Humans:** Work directly with users. If a request is unclear, ask which primary job it serves. Each community pair (Community Partner + Solutions Engineer) owns its analytics and validates outcomes with users.
+- **Humans:** Work directly with users. If a request is unclear, ask which primary job it serves. Each community pair (Community Partner + Community-Embedded Engineer) owns its analytics and validates outcomes with users.
 - **AI agents:** Read the Constitution and analytics. If evidence is missing, ask or label assumptions. Explore alternatives, implement, test and build measurement into the solution.
 
 ## User Constitution
@@ -170,6 +174,7 @@ Versions use `YYYY.MM.REVISION`. Start at revision 1 each month; increment the f
 
 **Publishing a new version:** Update the Version, Version date and version-history entry here, then commit the matching versioned PDF (`The-WeBuddhist-Method-vYYYY.MM.REVISION.pdf`) and any updated shareables to `main` together. The [Publish WeBuddhist Method workflow](https://github.com/WeBuddhist/method/actions/workflows/publish-method.yml) validates the files, creates the tagged release, publishes the versioned PDF and updates the permanent latest-PDF link automatically. Do not overwrite a published version.
 
+- **2026.12.9** - Name the Community-Embedded Engineer role and its CV and LinkedIn title, Forward Deployed Engineer. Clarify that AI writes all code while the engineer guides delivery and validates outcomes with users.
 - **2026.12.8** - Clarify three outputs per step. Capture routines when starting, document users in Step 2, explore and deliver in Step 3, then compare real outcomes in Step 4.
 - **2026.12.7** - Make the end user’s urge, pains and small joys the starting point for every feature, change and transformation within the four steps.
 - **2026.12.6** - Clarify the existing four steps, artifact ownership, delivery of versioned builds to users and the testing schedule. Keep at least 80% of the experience familiar in each phase.
