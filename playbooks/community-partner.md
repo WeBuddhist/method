@@ -18,44 +18,33 @@ You represent the community. Use your relationships, language and firsthand know
 - Join the community’s agreed channel, such as WhatsApp, LINE or WeChat. Set up visits or Google Meet calls in Calendar. Check that you can contribute to the shared Drive workspace, see the evidence you have permission to access and open the latest build.
 - Identify several members who can test early, including people with different needs and levels of experience.
 
-### 1. 🤝 Feel together
+### 1. Feel together
 
-- Join the actual practice, learning activity or event with members and, whenever possible, with your Solutions Engineer. Online participation counts.
-- Meet leaders, ordinary members, newcomers and people who struggle or stop using the current solution. Observe what happens, not just what people say should happen.
-- Ask what the person fundamentally wants to accomplish (**primary job**). Why does it matter? Feel their urge to get it done, their pains while doing it, and their joys while doing it.
-- Share their context: language, location, habits, traditions, trust, digital skills, connectivity, real constraints and existing solutions. Check your own interpretation directly with users.
-- Make space for different opinions. A leader's ideal routine and a member's actual routine may differ. Record both without judging or guessing.
+- 📅 **Connect** — Book time and start a group chat. Invite leaders, members, newcomers and people who stopped participating. Bring your engineer to the activity in person or online.
+- 🎙️ **Brain Dumps** — When starting with a community or exploring a new activity, invite people to describe their daily, weekly, monthly, yearly and occasional routines in their own language. Ask why each activity matters. Save their accounts in User Evidence and revisit only gaps or changes.
+- 📁 **Firsthand Evidence** — Join the activity and use what people use. Share the urge to accomplish the job, the pains and the small joys. Check what you understood. Save permitted notes, screenshots or recordings in User Evidence. Include different experiences. A leader’s ideal routine and a member’s real one can differ.
 
-### 2. 🎙️ Document what they feel
+### 2. Document what they feel
 
-- Speak in your own language. Record voice notes, consented photos or screenshots, and examples while the experience is fresh.
-- Ask AI to organize observations, feelings and measurements into the shared **User Constitution**. Keep sources, dates, estimates and confidence; distinguish what you observed from what people told you and what you assume.
-- Together, keep the Constitution focused: ideally 1–3 personas and 1–3 primary jobs (maximum 5 each), audience shares, priorities and evidence. Describe existing routines; do not prescribe a feature.
-- Capture concrete user requests and ideas in the **Solution Journal** with the original context. A request is a clue, not an instruction.
-- Review the AI-created notes for accuracy; remove identifying or sensitive details unless you have permission and an appropriate private place to store them.
+- 👥 **User Personas** — Identify who is doing the job and why. Aim for 1–3 personas and primary jobs, at most five of each. Record audience shares and label estimates.
+- 🗺️ **User Journeys** — Trace current activities, tools, language, traditions, workarounds and constraints. Locate pains and joys along the way. Record a baseline for comparison.
+- 📄 **User Constitution** — Speak in your own language. Check the engineer’s draft with users. Verify the personas, journeys, sources and priorities. Flag assumptions and protect private details. Explain what the community needs to preserve.
 
-**Voice-note prompt.** “I joined [person] for [activity]. They wanted to [job] because [urge]. They struggled when [pain]. They enjoyed [small joy]. Here’s what I saw, what they told me and what I still need to ask. We could try [idea] to make [moment] more enjoyable. Keep that idea in the Solution Journal until we test it.”
+**Voice-note prompt.** “I joined [person] for [activity]. They wanted to [job] because [urge]. They struggled when [pain]. They enjoyed [small joy]. Here’s what I saw, what they told me and what I still need to ask.”
 
-**Choose together.**
+### 3. Build with AI
 
-- Talk through the Constitution and analytics with the Solutions Engineer and AI. Explain what is essential, what is a tradition or community preference, and what is flexible.
-- Explore possible solutions without being attached to a specific feature. Review working web versions or demos with users quickly; explain the feeling and desired outcome, not the implementation.
-- Review the engineer’s **Product Specifications**. Check that the selected option and the way users will test it match what you agreed together.
+- 📓 **Solution Journal** — Explain the needs behind requests. Try AI prototypes or live edits with users. Help the engineer record options, local preferences and the reasons behind them.
+- 📋 **Product Specifications** — Compare options with users and agree on what to build. Check that the agreed change and test fit the community. Help source texts, images, translations, recordings and permissions. Arrange introductions to teachers and specialists.
+- 📱 **New Build** — Receive the tested nightly build from the engineer. Check the version, link, change and task. Help intended users open it. Your engineer handles the code, testing and deployment.
 
-### 3. ✨ Build with AI
+Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace such as every two days.
 
-- Help source practice texts, translations, images and schedules. Arrange recordings or introductions to teachers and specialists. Confirm permissions and any necessary approvals.
-- Help make the community's settings and defaults consistent with its practice. Clarify whether a setting is required by the community or just a preference.
-- Your Solutions Engineer builds, tests and deploys with AI. You remain involved in decisions and usability, not just in handing off feedback.
-- Receive the tested nightly build from the engineer. Check the version, link and task to try. Confirm you can open it and help intended users get access. Start with daily cycles. Expect a new build every day during events and other intensive periods. In quieter periods, agree on a pace that fits the community, such as every two days.
+### 4. Feel again with more users
 
-### 4. 👥 Feel again with more users
-
-- Test it yourself or share it with beta testers, early adopters and other stakeholders. Return to the original users and bring in more people. Repeat the real activity together.
-- Ask the person to show you what felt easier, what still hurt and which familiar joys stayed or disappeared. Did the change bring any new joy?
-- Review automated analytics and qualitative feedback with the Solutions Engineer. Help interpret numbers in the community context. Ask for examples, not only opinions.
-- If an issue arises during a live event, alert your pair immediately, give context and recheck with participants once fixed. Do not wait until an event ends.
-- Send the engineer the version tested, what happened and any permitted notes or screenshots for **User Evidence**. Agree on the next priority and book the next session.
+- 📅 **Follow-up Meetings** — Schedule the next real activity with returning users and invite more members, beta testers and early adopters.
+- 📁 **Firsthand Evidence** — Try the new build together in real life. Save observations, feedback and analytics with the version tested in User Evidence. During events, flag urgent issues immediately and recheck fixes with participants.
+- 📊 **Measured Outcomes** — Is the same job easier, less painful and more enjoyable? Compare completion, effort and errors with the baseline. Ask which moments people enjoyed or missed. Review the evidence together, record the decision in the Journal and repeat.
 
 **Protect familiar routines.** Help the engineer identify what people rely on. Keep at least 80% of the experience familiar and change at most 20% per phase. Ask returning users to try the task without coaching. If they feel lost, say where and pause the next phase until they feel at home. Several builds can belong to one phase.
 

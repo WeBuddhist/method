@@ -12,43 +12,43 @@ You own documentation and delivery from the first meeting through every release 
 
 **Every change starts with an end user.** Before building, trace the proposal to one person’s job and all three feelings. What drives them? Where do they struggle? Which small moments do they enjoy? Join them to find out. A feature request can start the conversation.
 
-### 1. 🤝 Feel together
+### 1. Feel together
 
-- Join the Community Partner and users in their actual Buddhist activities, in person or online. Use what they use, observe the real environment and talk to both leaders and members.
-- Feel the urge to accomplish the **primary job**, and the pains and joys while doing it. Ask why the job matters. Confirm your understanding directly with users.
-- When asked for a feature, stop and ask: who needs this, what primary job is it for, and where does it fit in the User Constitution? Push back respectfully if context is missing.
-- Aim to spend 80% of working time with the people you serve. Help the Community Partner get access to the group channel, Calendar or Meet invitations, the relevant Drive workspace and test builds.
-- Make sure each encounter leaves concrete **User Evidence** in Drive. If capture fails, fix the process. For example, set up an easy voice-note upload or use an approved tool to turn a consented recording into draft notes. Check AI summaries against their sources.
+- 📅 **Connect** — Help the partner set up meetings and a group chat. Check access to Calendar, Meet, Drive and test builds. Aim to spend 80% of your time with users.
+- 🎙️ **Brain Dumps** — When starting with a community or exploring a new activity, invite people to describe their daily, weekly, monthly, yearly and occasional routines in their own language. Ask why each activity matters. Save their accounts in User Evidence and revisit only gaps or changes.
+- 📁 **Firsthand Evidence** — Join the activity and use what people use. Share the urge to accomplish the job, the pains and the small joys. Check what you understood. Save permitted notes, screenshots or recordings in User Evidence. Fix capture problems, for example by setting up voice-note uploads. Check AI transcripts against the originals.
 
-### 2. 🎙️ Document what they feel
+### 2. Document what they feel
 
-- Capture voice notes in your own language, observations, screenshots (with consent), and measurements. Let AI organize them into the **User Constitution** and keep it current.
-- Review the evidence with your Community Partner. Separate observation, user reports, measurements, team assumptions and AI hypotheses. Focus on 1–3 personas and primary jobs where possible, maximum 5 of each.
-- Document existing solutions, actual constraints and baseline measures. Preserve user-requested features and our ideas separately in the **Solution Journal**; no implementation or proposed feature belongs in the Constitution.
-- Maintain the **User Evidence** and **Solution Journal** folders and the **User Constitution** and **Product Specifications** documents in the relevant Drive workspace. Link existing files and issues. Keep sensitive material in its authorized location.
+- 👥 **User Personas** — Identify who is doing the job and why. Aim for 1–3 personas and primary jobs, at most five of each. Record audience shares and label estimates.
+- 🗺️ **User Journeys** — Trace current activities, tools, language, traditions, workarounds and constraints. Locate pains and joys along the way. Record a baseline for comparison.
+- 📄 **User Constitution** — Use AI to organize the personas and journeys in the living document. Link sources, dates and confidence. Distinguish observations, user accounts, measurements and hypotheses. Validate priorities with users and your partner. Keep sensitive sources in their authorized locations.
 
-- Give AI the Constitution and relevant analytics. Ask it to challenge assumptions and explore alternatives, including non-software solutions. For a fresh-start exploration, withhold proposed mechanisms and technical stack until after the first pass.
-- Compare options with users and the Community Partner. Try prototypes or live edits together. Keep alternatives and reasons in the Journal. In Product Specifications, link each agreed change to the job, urge, pains and small joys in the Constitution. State what should improve, what must stay enjoyable and how users will check it. Link designs, issues and bug reports.
+Maintain the User Evidence and Solution Journal folders and the User Constitution and Product Specifications documents in the relevant Drive workspace. Link existing files and issues.
 
-### 3. ✨ Build with AI
+### 3. Build with AI
 
-- Build from the agreed Product Specifications. Use the Constitution to check the job and the outcome.
+- 📓 **Solution Journal** — Give AI the Constitution and analytics. Explore alternatives, including non-software changes. Save user requests in context, AI prototypes, live edits and reasons for decisions. For a fresh look, withhold proposed features and the technical stack on the first pass.
+- 📋 **Product Specifications** — Compare options with users and agree on what to build. Link each choice to the job and three feelings, designs, issues and tests. Define how to measure outcomes before deploying.
+- 📱 **New Build** — Implement and test the agreed change with AI. Deliver the nightly build to your partner and users. Include the version, link or installation steps, what changed and one task. Confirm people can open it.
+
+Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace such as every two days.
+
+**Engineering checks**
+
 - Reuse existing capabilities in the mother app, Studio, library, backend or Academy before creating anything new. Customize, improve and add features; do not duplicate an existing capability from scratch.
 - Build a working web solution first where appropriate, then deliver mobile or other platforms as needed. Fix bugs, improve existing features and build new ones, including all necessary data, texts, translations, audio, videos, chatbots and backend services.
 - Let AI automate tests, analytics, feedback collection and classification. Define event/metrics and success measures before deployment, including job success, less pain and more joy. The pair—not a dedicated analytics team—owns analysis.
 - Review AI's work for usability, correctness, privacy, security, accessibility, maintainability and religious/cultural accuracy with the Community Partner. Use automated tests, safe staged rollout and rollback when changes could disrupt users; then deploy promptly.
 - Record experiments and implementation decisions in the Solution Journal. Community-specific frontends, features and local data/backends can move quickly when necessary, using safe access and a clear migration path; do not compromise shared infrastructure or create duplicate data unnecessarily.
-- Deliver a tested, versioned nightly build to the Community Partner and intended users, directly or through the partner. Include a working link or installation steps, what changed and one task to try. Check users can open it. A successful deployment alone does not complete this step.
-- Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace that fits the community, such as every two days.
 
 **AI brief.** “Show the evidence for the end user’s job, urge, pains and small joys. Flag gaps for us to check with users. Compare ways to ease the pain, protect existing joys and add a small new joy. Label new ideas as hypotheses. Build the agreed option from Product Specifications and help us test the impact with users.”
 
-### 4. 👥 Feel again with more users
+### 4. Feel again with more users
 
-- Use the working solution together with the Community Partner and more real users, not only team members. Check how it actually feels during the primary job.
-- Compare evidence before and after: completion, time/effort, errors or friction, user descriptions of joy and meaningful progress. Review automated quantitative analytics and AI-organized qualitative feedback daily when useful.
-- During live events, monitor critical experience signals and fix urgent problems promptly; verify with users on the same day when feasible. Don't wait until the event ends.
-- Link fresh evidence to the build users tested. Record the outcome and next decision in the Journal. Revise the Constitution when warranted and the Specifications when the team agrees on a change. Confirm the next session with the Community Partner.
+- 📅 **Follow-up Meetings** — Confirm sessions with your partner before testing. Include returning users and people trying the task for the first time.
+- 📁 **Firsthand Evidence** — Try the new build together in real life. Save observations, feedback and analytics with the version tested in User Evidence. During events, flag urgent issues immediately and recheck fixes with participants.
+- 📊 **Measured Outcomes** — Is the same job easier, less painful and more enjoyable? Compare completion, effort and errors with the baseline. Ask which moments people enjoyed or missed. Review the evidence together, record the decision in the Journal and repeat.
 
 **Plan transitions around the user.** In Product Specifications, show the current journey, the familiar parts to keep (at least 80%), the changes allowed this phase (at most 20%) and the later phases. Estimate what people must relearn, weighted by frequency and effort. A 90% redesign needs at least five phases. Count changes across builds within a phase. Advance only when returning users can do their work comfortably. If they struggle, simplify or restore familiar cues first.
 

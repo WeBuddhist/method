@@ -28,10 +28,12 @@ Save the two images to your phone and share them with your pair. The written gui
 
 ## Start together
 
-1. **Feel together.** Agree on a group channel, Drive access and a meeting. Join the activity and save permitted notes, recordings or screenshots in the **User Evidence** folder.
-2. **Document what they feel.** Prioritize needs in the **User Constitution**. Compare ideas and prototypes in the **Solution Journal** folder. Record agreed changes and tests in **Product Specifications**.
-3. **Build with AI.** The engineer sends a tested nightly build to the partner and intended users. Include the version, how to open it, what changed and what to try. Confirm access.
-4. **Feel again with more users.** The partner tests or invites others to try the change. Watch together, save evidence against that version and schedule the next session.
+1. **Feel together** · 📅 Connect · 🎙️ Brain Dumps (when starting) · 📁 Firsthand Evidence
+2. **Document what they feel** · 👥 User Personas · 🗺️ User Journeys · 📄 User Constitution
+3. **Build with AI** · 📓 Solution Journal · 📋 Product Specifications · 📱 New Build
+4. **Feel again with more users** · 📅 Follow-up Meetings · 📁 Firsthand Evidence · 📊 Measured Outcomes
+
+When joining a community or exploring a new activity, ask what users do daily, weekly, monthly and yearly, and why. Reuse that account on later visits. Test the new build together on the same job. Is it easier to finish, less painful and more enjoyable?
 
 Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace that fits the community, such as every two days. Each sprint, bring reusable improvements to the mother product review.
 
