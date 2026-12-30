@@ -2,8 +2,18 @@
 
 **We feel. AI builds. Repeat.**
 
-**Version:** 2026.12.6  
+**Version:** 2026.12.7  
 **Version date:** 30 December 2026
+
+## Every change starts with an end user
+
+Before choosing a feature or planning a transformation, join someone as they do the job. Share three feelings with them.
+
+1. **The urge.** What are they trying to get done? Why does it matter to them right now? Start here.
+2. **The pains.** As they try, where do they struggle, get frustrated or lose their way?
+3. **The small joys.** Which moments do they enjoy? What should we preserve? What small change might bring them more joy?
+
+Follow the same person through the same job. Let them show you. Check your understanding together.
 
 [Download latest PDF](https://github.com/WeBuddhist/method/releases/latest/download/The-WeBuddhist-Method.pdf) · [Versioned releases](https://github.com/WeBuddhist/method/releases) · [Four-step poster](method.png) · [Before-and-after poster](before-after.png)
 
@@ -48,6 +58,8 @@ Keep four artifacts in the relevant product or service workspace in Drive. The f
 
 First, synthesize the evidence. Create the Constitution or revise it when the evidence warrants a change. A Feedback Digest is a view of recent evidence. Then use the Constitution to explore options with users and AI. Try different versions of a screen together. Keep all options in the Journal and move agreed choices into the Specifications. The Community Partner contributes and checks the interpretation. The engineer keeps all four artifacts current and fixes gaps in how the team captures information.
 
+**Before committing to a change**, link it to the end user’s job, urge, pains and small joys. Explain what the change should improve and what it must protect. If a feeling is unclear, ask the user. Keep possible new joys as ideas to test until users experience them.
+
 ### 3. Build with AI
 
 **Output — a tested, versioned build in users’ hands.** The Solutions Engineer uses the Product Specifications to guide AI, checks the change and delivers the nightly build to the Community Partner and intended testers, directly or through the partner. Give them the version or date, a working link or installation instructions, what changed and one task to try. Confirm they can open it.
@@ -62,7 +74,7 @@ Start with daily cycles. Deliver a new build every day during events and other i
 
 **Output — new User Evidence and the next meeting.** The Community Partner tries the build or brings in beta testers, early adopters and other stakeholders. Join them as they repeat the real task. Compare job success, pain and joy with the previous experience. The engineer links feedback to the version tested and records the decision to keep, improve or stop in the Journal. Book the next session and repeat.
 
-**Example.** A practitioner loses her place while requesting a blessing. Save her account in User Evidence. The Constitution records the need to keep chanting. Compare two layouts in the Journal. The Specifications say the verse must stay visible while she types. Send her the updated build and watch whether she can follow the next verse. Save what happened as new evidence.
+**Example.** A practitioner wants to request a blessing for her mother while chanting. The form hides the verse and she loses her place. She loves hearing her voice join the group. Could she keep that small joy if the verse stayed visible as she typed? Try a layout together. On the next build, watch whether she keeps chanting and ask if she still feels part of the group.
 
 ## Keep at least 80% familiar in each phase
 
@@ -135,7 +147,7 @@ The Constitution describes the **what and why**, not a prescribed ideal experien
 
 ## Keep a separate Solution Journal
 
-Record all proposed solutions here, whether suggested by users, our team or AI. Include high-level concepts, inspirational examples, interaction patterns, features, prototypes, experiments and their results, designs, architecture and technical decisions. Label the source of each idea and link user requests to the original evidence. Link each hypothesis to a primary job, pain or joy. Treat ideas as optional and challengeable, never as Constitution requirements.
+Record all proposed solutions here, whether suggested by users, our team or AI. Include high-level concepts, inspirational examples, interaction patterns, features, prototypes, experiments and their results, designs, architecture and technical decisions. Label the source of each idea and link user requests to the original evidence. Link each idea to the job, the urge, the pains and the small joys. Treat ideas as optional and challengeable, never as Constitution requirements.
 
 ## Give new AI models a fresh start
 
@@ -163,6 +175,7 @@ Versions use `YYYY.MM.REVISION`. Start at revision 1 each month; increment the f
 
 **Publishing a new version:** Update the Version, Version date and version-history entry here, then commit the matching versioned PDF (`The-WeBuddhist-Method-vYYYY.MM.REVISION.pdf`) and any updated shareables to `main` together. The [Publish WeBuddhist Method workflow](https://github.com/WeBuddhist/method/actions/workflows/publish-method.yml) validates the files, creates the tagged release, publishes the versioned PDF and updates the permanent latest-PDF link automatically. Do not overwrite a published version.
 
+- **2026.12.7** - Make the end user’s urge, pains and small joys the starting point for every feature, change and transformation within the four steps.
 - **2026.12.6** - Clarify the existing four steps, artifact ownership, delivery of versioned builds to users and the testing schedule. Keep at least 80% of the experience familiar in each phase.
 - **2026.12.5** - Strengthen user reality with deeper motivations, prioritization, wider environment, stakeholders and trust, say/do gaps and evidence quality; add section icons.
 - **2026.12.4** - Replace Desired Experience with Success Measures; distinguish existing, user-requested and proposed solutions; strengthen first-principles exploration.
