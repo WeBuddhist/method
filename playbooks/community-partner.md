@@ -8,7 +8,7 @@
 
 ## Your role
 
-You represent the community. Use your relationships, language and firsthand knowledge to keep the team in regular contact with members. Help the Solutions Engineer understand what is happening, answer questions and find people who know what you do not. Both of you are responsible for results. The engineer owns the documentation and the build. You are never expected to code, build or deploy.
+You represent the community. Use your relationships, language and firsthand knowledge to keep the team in regular contact with members. Help the Community-Embedded Engineer (Forward Deployed Engineer) understand what is happening, answer questions and find people who know what you do not. Both of you are responsible for results. The engineer owns the documentation and the build. You are never expected to code, build or deploy.
 
 **Every change starts with an end user.** Join a member doing the real job. Ask what they feel the urge to accomplish and why. Notice what hurts and which small moments they enjoy. Help the engineer protect those joys and explore what might add another. Check the idea with members themselves.
 
@@ -36,7 +36,7 @@ You represent the community. Use your relationships, language and firsthand know
 
 - 📓 **Solution Journal** — Explain the needs behind requests. Try AI prototypes or live edits with users. Help the engineer record options, local preferences and the reasons behind them.
 - 📋 **Product Specifications** — Compare options with users and agree on what to build. Check that the agreed change and test fit the community. Help source texts, images, translations, recordings and permissions. Arrange introductions to teachers and specialists.
-- 📱 **New Build** — Receive the tested nightly build from the engineer. Check the version, link, change and task. Help intended users open it. Your engineer handles the code, testing and deployment.
+- 📱 **New Build** — Receive the tested nightly build from the engineer. Check the version, link, change and task. Help intended users open it. AI writes the code. Your Community-Embedded Engineer checks the result and manages delivery.
 
 Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace such as every two days.
 
@@ -56,7 +56,7 @@ Start with daily cycles. Deliver a new build every day during events and other i
 | Members and leaders describe different needs | Document both views and observed behavior. Confirm which community rules are essential; do not substitute one opinion for everyone else's. |
 | People say they like something but do not use it | Join their activity and find out why. Compare feedback with actual use and analytics. |
 | Users struggle with the app at an event | Share exactly who is affected, the situation and what they were trying to do. Get the pair to check and fix promptly; confirm with users. |
-| A user wants a solution that already exists elsewhere | Tell the Solutions Engineer what works and why; explore reuse rather than asking for a duplicate. |
+| A user wants a solution that already exists elsewhere | Tell the Community-Embedded Engineer what works and why; explore reuse rather than asking for a duplicate. |
 | The issue is unclear | Stop and ask for context. Don't invent a requirement or send an unexplained task. |
 | A user shares private information | Ask consent before recording; minimize and store it only in approved private systems. Never post sensitive material publicly. |
 

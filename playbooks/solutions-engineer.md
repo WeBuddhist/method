@@ -1,12 +1,20 @@
-# Solutions Engineer playbook
+# Community-Embedded Engineer (Forward Deployed Engineer)
+
+**Role playbook**
 
 **Feel together. Guide AI. Build and measure.**
 
 [← All playbooks](README.md) · [WeBuddhist Method](../README.md) · [Shareable image](solutions-engineer.png)
 
-<img src="solutions-engineer.png" width="360" alt="Solutions Engineer four-step guide">
+<img src="solutions-engineer.png" width="360" alt="Community-Embedded Engineer four-step guide">
 
 ## Your role
+
+Use **Community-Embedded Engineer (CEE)** within WeBuddhist and with partners. Use **Forward Deployed Engineer (FDE)** on CVs and LinkedIn. Both titles describe the same role.
+
+**AI writes all the code.** You decide with users which problems deserve attention, guide AI, check quality, deliver the build and help people adapt. Manual coding is outside the role.
+
+Use empathy and curiosity to uncover problems people struggle to put into words. Learn how the community works and what its traditions mean. Build trust through clear communication, use creativity to explore options and take responsibility for the results.
 
 You own documentation and delivery from the first meeting through every release and follow-up. You and the Community Partner share responsibility for user outcomes and analytics. Join users directly, exercise technical judgment and guide AI. The Community Partner represents the community, helps you reach people and contributes evidence and feedback.
 
@@ -30,15 +38,15 @@ Maintain the User Evidence and Solution Journal folders and the User Constitutio
 
 - 📓 **Solution Journal** — Give AI the Constitution and analytics. Explore alternatives, including non-software changes. Save user requests in context, AI prototypes, live edits and reasons for decisions. For a fresh look, withhold proposed features and the technical stack on the first pass.
 - 📋 **Product Specifications** — Compare options with users and agree on what to build. Link each choice to the job and three feelings, designs, issues and tests. Define how to measure outcomes before deploying.
-- 📱 **New Build** — Implement and test the agreed change with AI. Deliver the nightly build to your partner and users. Include the version, link or installation steps, what changed and one task. Confirm people can open it.
+- 📱 **New Build** — Guide AI to implement the change. Test it before release. Deliver the nightly build to your partner and users. Include the version, link or installation steps, what changed and one task. Confirm people can open it.
 
 Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace such as every two days.
 
 **Engineering checks**
 
 - Reuse existing capabilities in the mother app, Studio, library, backend or Academy before creating anything new. Customize, improve and add features; do not duplicate an existing capability from scratch.
-- Build a working web solution first where appropriate, then deliver mobile or other platforms as needed. Fix bugs, improve existing features and build new ones, including all necessary data, texts, translations, audio, videos, chatbots and backend services.
-- Let AI automate tests, analytics, feedback collection and classification. Define event/metrics and success measures before deployment, including job success, less pain and more joy. The pair—not a dedicated analytics team—owns analysis.
+- Where appropriate, have AI build a working web version first, followed by mobile or other platforms as needed. Guide AI through fixes, improvements and new features, including all necessary data, texts, translations, audio, videos, chatbots and backend services.
+- Let AI automate tests, analytics, feedback collection and classification. Define event/metrics and success measures before deployment, including job success, less pain and more joy. You and the Community Partner own the analysis.
 - Review AI's work for usability, correctness, privacy, security, accessibility, maintainability and religious/cultural accuracy with the Community Partner. Use automated tests, safe staged rollout and rollback when changes could disrupt users; then deploy promptly.
 - Record experiments and implementation decisions in the Solution Journal. Community-specific frontends, features and local data/backends can move quickly when necessary, using safe access and a clear migration path; do not compromise shared infrastructure or create duplicate data unnecessarily.
 
