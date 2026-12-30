@@ -2,7 +2,7 @@
 
 **We feel. AI builds. Repeat.**
 
-**Version:** 2026.12.7  
+**Version:** 2026.12.8  
 **Version date:** 30 December 2026
 
 ## Every change starts with an end user
@@ -25,46 +25,37 @@ Follow the same person through the same job. Let them show you. Check your under
   <a href="before-after.png"><img src="before-after.png" alt="Before and after: human relay versus shared experiences and feelings" width="340" /></a>
 </p>
 
-*The original four-step poster uses the term “Product Constitution.” The current name is User Constitution, as defined below.*
-
 Every product or service must have its own **User Constitution**. It is the living foundation for all decisions: a description of users, their reality and how we measure improvements in their lives. It does not prescribe a product or technology. Both humans and AI agents must use it.
 
 ## The four-step method
 
-1. **Feel together.** Join users in a real activity. Understand their urge, pains and joys. Confirm what you heard and save evidence.
-2. **Document what they feel.** Organize the evidence with AI, explore alternatives with users and record what you agree to build.
-3. **Build with AI.** Implement the agreed improvement, test it and put the updated version in users’ hands.
-4. **Feel again with more users.** Try it together. Is the job easier? Is there less pain and more joy? Record the result and meet again.
-
-**Repeat with users.** Update the Constitution whenever new evidence changes what we know.
+The **Community Partner** brings people together and represents the community. The **Solutions Engineer** owns documentation and delivery from day one. Both join real activities and take responsibility for outcomes.
 
 ## What each step produces
 
-The same four steps apply to every community. The **Community Partner** represents the community and keeps people involved. The **Solutions Engineer** owns documentation and delivery from day one. Both join real activities, check what they learn and share responsibility for user outcomes and analytics.
+These twelve outputs fit into the existing workspace. Save raw material once in **User Evidence** or the **Solution Journal** in Drive. Organize it in the **User Constitution** or **Product Specifications**. Link meetings and builds from the workspace. The engineer fixes any gaps in how the team captures evidence.
 
 ### 1. Feel together
 
-- **Meetings and communication.** The Community Partner connects the team with members, leaders and early testers. Agree on a group channel, book the next activity in Calendar and link both from the community’s Drive workspace. Record which sessions actually happened.
-- **User Evidence.** Leave each session with something concrete. With permission, save notes, a voice recording, a transcript, screenshots or photos in the product’s User Evidence folder in Drive. A dated note works when recording is inappropriate. The engineer makes sure the evidence is captured.
+- 📅 **Connect** — Set up meetings and a group chat. The partner brings members, leaders and early testers together. Link the channel and Calendar invitations from Drive. Record which sessions took place.
+- 🎙️ **Brain Dumps** — When starting with a community or exploring a new activity, invite people to talk freely in their own language. What do they do daily, weekly, monthly, yearly or on special occasions? Why? Save their accounts in User Evidence. On later visits, ask only about gaps or changes.
+- 📁 **Firsthand Evidence** — Join the activity. Share the urge to do the job, the pains along the way and the small joys. Check what you understood. With permission, save dated notes, recordings, transcripts, screenshots or photos in User Evidence.
 
 ### 2. Document what they feel
 
-Keep four artifacts in the relevant product or service workspace in Drive. The folders accept material in any language or format. The two living documents organize what the team knows and what it has agreed to build.
+- 👥 **User Personas** — Who does the work? Identify each group’s primary jobs and motivations. Include people who struggle or stop.
+- 🗺️ **User Journeys** — Map how people do the job today, including existing tools, workarounds, pains and joys. Record how easy, painful and enjoyable it is now so you can compare later.
+- 📄 **User Constitution** — Create or update this living document with the personas and journeys. Organize and prioritize needs with users. Link the evidence and label assumptions. Keep proposed solutions for Step 3.
 
-| Focus | Working folder | Living document |
-| --- | --- | --- |
-| Understand users | **User Evidence** holds original observations, reports, feedback and measurements. | **User Constitution** prioritizes users’ jobs, journeys, pains, joys, constraints and success measures. Link findings to evidence and identify assumptions. |
-| Explore solutions | **Solution Journal** holds requests, alternatives, sketches, screenshots, prototypes, experiments and results. | **Product Specifications** describe agreed behavior, what to change and how to check it. Link selected designs, GitHub issues and bug reports. |
-
-First, synthesize the evidence. Create the Constitution or revise it when the evidence warrants a change. A Feedback Digest is a view of recent evidence. Then use the Constitution to explore options with users and AI. Try different versions of a screen together. Keep all options in the Journal and move agreed choices into the Specifications. The Community Partner contributes and checks the interpretation. The engineer keeps all four artifacts current and fixes gaps in how the team captures information.
-
-**Before committing to a change**, link it to the end user’s job, urge, pains and small joys. Explain what the change should improve and what it must protect. If a feeling is unclear, ask the user. Keep possible new joys as ideas to test until users experience them.
+The partner checks the interpretation with users. The engineer checks AI summaries against the sources. A Feedback Digest is a view of recent User Evidence.
 
 ### 3. Build with AI
 
-**Output — a tested, versioned build in users’ hands.** The Solutions Engineer uses the Product Specifications to guide AI, checks the change and delivers the nightly build to the Community Partner and intended testers, directly or through the partner. Give them the version or date, a working link or installation instructions, what changed and one task to try. Confirm they can open it.
+- 📓 **Solution Journal** — Explore options with users and AI. Save requests, ideas, screenshots, AI prototypes and experiments in this folder. Try live edits together. Record why people prefer an option and which possibilities remain open.
+- 📋 **Product Specifications** — Compare options with users. Write down what to build, how it should work and how to test it. Link the choice to the job, urge, pains and small joys in the Constitution. State what to improve and what to preserve. Link designs, issues and bug reports.
+- 📱 **New Build** — The engineer implements and tests the agreed change with AI. Deliver the versioned nightly build to the partner and users. Include the date or version, a working link or installation steps, what changed and one task to try. Confirm users can open it.
 
-Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace that fits the community, such as every two days. A prototype can help people choose in Step 2. Step 3 ends when people can actually use the updated version. For a service, deliver the revised material or process people can try.
+Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace such as every two days. A prototype helps users choose. Delivery means users have a working version in hand. For a service, give them the revised material or process to try.
 
 **Example handoff**
 
@@ -72,17 +63,21 @@ Start with daily cycles. Deliver a new build every day during events and other i
 
 ### 4. Feel again with more users
 
-**Output — new User Evidence and the next meeting.** The Community Partner tries the build or brings in beta testers, early adopters and other stakeholders. Join them as they repeat the real task. Compare job success, pain and joy with the previous experience. The engineer links feedback to the version tested and records the decision to keep, improve or stop in the Journal. Book the next session and repeat.
+- 📅 **Follow-up Meetings** — First, book time with returning and new users. Include beta testers, early adopters or people who struggled before.
+- 📁 **Firsthand Evidence** — Test the new build together in real life. Repeat the same job. Save observations, feedback and analytics in User Evidence with the date and version tested.
+- 📊 **Measured Outcomes** — Compare with the earlier experience. Is the job easier to finish? Check completion, effort or time. Is it less painful? Look for errors and ask where people still struggle. Is it more enjoyable? Ask which small joys stayed, appeared or disappeared. Record what improved, stayed the same or got worse.
 
 **Example.** A practitioner wants to request a blessing for her mother while chanting. The form hides the verse and she loses her place. She loves hearing her voice join the group. Could she keep that small joy if the verse stayed visible as she typed? Try a layout together. On the next build, watch whether she keeps chanting and ask if she still feels part of the group.
+
+**Repeat.** Record the decision to keep, improve or stop in the Journal. Use fresh evidence to revisit the Constitution when needed. Arrange the next session with users.
 
 ## Keep at least 80% familiar in each phase
 
 For a major transformation, change **no more than 20% of the user experience in any one phase**. This is a WeBuddhist design rule. It concerns what users have to relearn, separate from the team’s 80/20 goal for working time.
 
 - **Feel together.** Walk through the current journey. Ask which routines, words, controls and landmarks people rely on. Pay attention to the parts they use most.
-- **Document what they feel.** Map the familiar journey in the Constitution. Compare transition options in the Journal. In Product Specifications, identify what stays familiar, what changes now, what waits and how users will test it. Estimate the share of the experience affected from the user’s perspective, including effort and frequency. Counting screens or lines of code can be misleading.
-- **Build with AI.** Ship only the agreed phase. Count all changes in that phase together. Several nightly builds can refine one phase. A new build does not reset the 20% limit.
+- **Document what they feel.** Map the familiar journey in the Constitution. Identify what people rely on and what they find difficult.
+- **Build with AI.** Compare transition options in the Journal. In Product Specifications, identify what stays familiar, what changes now, what waits and how users will test it. Estimate the share of the experience affected from the user’s perspective, including effort and frequency. Counting screens or lines of code can be misleading. Ship only the agreed phase. Count all changes in that phase together. Several nightly builds can refine one phase. A new build does not reset the 20% limit.
 - **Feel again with more users.** Watch returning users perform the same task. Can they find their way without coaching? Do they feel at home? If they get lost, pause and simplify or restore familiar cues. Begin the next phase only once users are comfortable.
 
 **Example.** A redesign affecting 90% of the original journey needs at least five phases. A possible plan is 20%, 20%, 20%, 20% and 10%, with smaller steps if needed. Check each phase against the experience people now know. For a chanting session, try a new way to request a blessing while keeping the familiar text, controls and navigation in place. Test that change before moving anything else.
@@ -175,6 +170,7 @@ Versions use `YYYY.MM.REVISION`. Start at revision 1 each month; increment the f
 
 **Publishing a new version:** Update the Version, Version date and version-history entry here, then commit the matching versioned PDF (`The-WeBuddhist-Method-vYYYY.MM.REVISION.pdf`) and any updated shareables to `main` together. The [Publish WeBuddhist Method workflow](https://github.com/WeBuddhist/method/actions/workflows/publish-method.yml) validates the files, creates the tagged release, publishes the versioned PDF and updates the permanent latest-PDF link automatically. Do not overwrite a published version.
 
+- **2026.12.8** - Clarify three outputs per step. Capture routines when starting, document users in Step 2, explore and deliver in Step 3, then compare real outcomes in Step 4.
 - **2026.12.7** - Make the end user’s urge, pains and small joys the starting point for every feature, change and transformation within the four steps.
 - **2026.12.6** - Clarify the existing four steps, artifact ownership, delivery of versioned builds to users and the testing schedule. Keep at least 80% of the experience familiar in each phase.
 - **2026.12.5** - Strengthen user reality with deeper motivations, prioritization, wider environment, stakeholders and trust, say/do gaps and evidence quality; add section icons.
