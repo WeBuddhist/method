@@ -8,7 +8,13 @@
 
 ## Your role
 
-You are part of, or genuinely close to, the Buddhist community you serve. You bring first-hand experience, language, relationships and cultural context. You are not a messenger who simply passes requests to a Solutions Engineer. You work as an equal partner, from understanding users to measuring the effect of our work.
+You represent the community. Use your relationships, language and firsthand knowledge to keep the team in regular contact with members. Help the Solutions Engineer understand what is happening, answer questions and find people who know what you do not. Both of you are responsible for results. The engineer owns the documentation and the build. You are never expected to code, build or deploy.
+
+## Get ready together
+
+- Agree on regular availability, ideally daily at the beginning and during events. Participation may be voluntary. WeBuddhist may offer a stipend when needed to make time for meetings, testing and outreach.
+- Join the community’s agreed channel, such as WhatsApp, LINE or WeChat. Set up visits or Google Meet calls in Calendar. Check that you can contribute to the shared Drive workspace, see the evidence you have permission to access and open the latest build.
+- Identify several members who can test early, including people with different needs and levels of experience.
 
 ### 1. 🤝 Feel together
 
@@ -28,21 +34,28 @@ You are part of, or genuinely close to, the Buddhist community you serve. You br
 
 **Voice-note prompt:** “I was with [type of user] during [activity]. They were trying to [job] because [urge]. I saw/heard/felt [pain or joy] while they tried to do it. They currently use [approach]. Here is what I directly observed and what they told me. We still need to check [unknown]. Organize this into the User Constitution; put solution ideas in the Solution Journal.”
 
-### 3. ✨ Build with AI — together
+**Choose together.**
 
 - Talk through the Constitution and analytics with the Solutions Engineer and AI. Explain what is essential, what is a tradition or community preference, and what is flexible.
 - Explore possible solutions without being attached to a specific feature. Review working web versions or demos with users quickly; explain the feeling and desired outcome, not the implementation.
-- Help prepare accurate, appropriate texts, translations, audio, videos, schedules and practice material. Confirm permissions and the leader's approval when needed.
+- Review the engineer’s **Product Specifications**. Check that the selected option and the way users will test it match what you agreed together.
+
+### 3. ✨ Build with AI
+
+- Help source practice texts, translations, images and schedules. Arrange recordings or introductions to teachers and specialists. Confirm permissions and any necessary approvals.
 - Help make the community's settings and defaults consistent with its practice. Clarify whether a setting is required by the community or just a preference.
 - Your Solutions Engineer builds, tests and deploys with AI. You remain involved in decisions and usability, not just in handing off feedback.
+- Receive the tested nightly build from the engineer. Check the version, link and task to try. Confirm you can open it and help intended users get access. Start with daily cycles. Expect a new build every day during events and other intensive periods. In quieter periods, agree on a pace that fits the community, such as every two days.
 
 ### 4. 👥 Feel again with more users
 
-- Bring users to the working solution; repeat the actual activity together, not just a demo. Include people beyond the initial interview group.
+- Test it yourself or share it with beta testers, early adopters and other stakeholders. Return to the original users and bring in more people. Repeat the real activity together.
 - Ask and observe: did they get the job done more easily? Less pain? More joy? What surprised us?
 - Review automated analytics and qualitative feedback with the Solutions Engineer. Help interpret numbers in the community context. Ask for examples, not only opinions.
 - If an issue arises during a live event, alert your pair immediately, give context and recheck with participants once fixed. Do not wait until an event ends.
-- Document the result, agree on the next priority and repeat.
+- Send the engineer the version tested, what happened and any permitted notes or screenshots for **User Evidence**. Agree on the next priority and book the next session.
+
+**Protect familiar routines.** Help the engineer identify what people rely on. Keep at least 80% of the experience familiar and change at most 20% per phase. Ask returning users to try the task without coaching. If they feel lost, say where and pause the next phase until they feel at home. Several builds can belong to one phase.
 
 ## What to do in real situations
 

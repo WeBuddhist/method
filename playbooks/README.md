@@ -14,10 +14,11 @@ Two people, one community, one shared goal: help Buddhists practice, learn and c
 
 Save the two images to your phone and share them with your pair. The written guides explain what to do in specific situations. They are working documents: improve them together as we learn.
 
-## One team, not a handoff
+## Responsibilities
 
 - Both roles share users' actual experiences, online or in person, from the first step to the next round of user testing.
-- Both document the **User Constitution**, grounded in what people actually do, feel and need; keep proposed solutions in the separate **Solution Journal**.
+- The **Community Partner** arranges contact, sources materials, recruits testers and checks the evidence and decisions with users. The partner has no build duties.
+- The **Solutions Engineer** owns all four Drive artifacts, solves documentation problems, builds with AI and gets the tested version to users.
 - Both own community outcomes and analytics. The Solutions Engineer builds measurement; the Community Partner helps interpret it with users.
 - Community Partners work in [WeBuddhist-Team](https://github.com/WeBuddhist-Team). Solutions Engineers work in [WeBuddhist](https://github.com/WeBuddhist). Use the same evidence, decisions and links across both organizations.
 - Never relay a feature request blindly. Ask which primary job it serves, experience the situation and use AI to explore alternatives.
@@ -25,10 +26,13 @@ Save the two images to your phone and share them with your pair. The written gui
 
 ## Start together
 
-1. Agree on your community and the person who can help you meet real users.
-2. Join a real activity and find the primary job, urges, pains and joys.
-3. Update the User Constitution and establish the baseline. Set aside solution ideas in the Solution Journal.
-4. Build with AI and measure; use a working web version first when appropriate. Test with real users, learn, and repeat.
-5. Bring reusable improvements to each sprint review to strengthen the mother products, constitutions and library.
+1. **Feel together.** Agree on a group channel, Drive access and a meeting. Join the activity and save permitted notes, recordings or screenshots in the **User Evidence** folder.
+2. **Document what they feel.** Prioritize needs in the **User Constitution**. Compare ideas and prototypes in the **Solution Journal** folder. Record agreed changes and tests in **Product Specifications**.
+3. **Build with AI.** The engineer sends a tested nightly build to the partner and intended users. Include the version, how to open it, what changed and what to try. Confirm access.
+4. **Feel again with more users.** The partner tests or invites others to try the change. Watch together, save evidence against that version and schedule the next session.
+
+Start with daily cycles. Deliver a new build every day during events and other intensive periods. In quieter periods, agree on a pace that fits the community, such as every two days. Each sprint, bring reusable improvements to the mother product review.
+
+**For a big change**, keep at least 80% of the experience familiar and change at most 20% per phase. The partner checks familiarity with returning users. The engineer stages the work across as many builds as needed. Move on when users feel comfortable.
 
 **Our measure of success:** users get the main job done more easily, with less pain and more joy.
